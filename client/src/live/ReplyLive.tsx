@@ -596,7 +596,7 @@ function Page({ appMode = false, who = null, onBack, helpSent, scrollKey, onAddC
           {appMode ? (
             <button type="button" className="rp-close" onClick={onBack}><ChevronLeft size={18} /> Messages</button>
           ) : (
-            <button type="button" className="rp-close" onClick={() => { if (window.history.length > 1) window.history.back(); }}>
+            <button type="button" className="rp-close" onClick={() => { window.location.hash = '#/app'; }}>
               <ChevronLeft /> Close
             </button>
           )}
